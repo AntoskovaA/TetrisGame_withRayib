@@ -1,0 +1,8 @@
+*.exe
+*.dsym
+*.dll
+*.txt
+.vscode/
+Makefile
+main.code-workspace
+main
